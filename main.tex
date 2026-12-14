@@ -6,6 +6,7 @@
 \usepackage{vwcol}
 \usepackage{latexsym}
 \usepackage{fontawesome5} % For email symbol, add this to preamble
+\usepackage{needspace} % keeps a section heading from being stranded at a page foot
 
 \usepackage{graphicx, calc}
 \definecolor{BS_color}{RGB}{78,42,132}
@@ -81,6 +82,7 @@
     \input{sec/5_research_experience}
     \input{sec/3_professional_experience}
 
+    \needspace{5\baselineskip}
     \begin{rSection}
         {Publications}
         \vspace{-0.5mm}
@@ -92,6 +94,12 @@
         % $\rhd$ \underline{{\textbf{\large Thrust I. Efficient Machine Learning}}}
         \vspace{-1mm}
         
+        \publication{\textbf{Bingqi Shang}, Yang Zhang, Yiwei Chen, Changsheng Wang, Shiyu Chang, Bingquan Shen, Sijia Liu}
+        {Can Native Safety Travel? Reusing Safety Pretraining Across Models via On-Policy Distillation}
+        {arXiv\textquotesingle2026}
+        {https://arxiv.org/abs/2610.27555}
+
+        \vspace{-1mm}
         \publication{Yiwei Chen*, \textbf{Bingqi Shang}*, Sijia Liu}
         {Who Built This Model? Tracing LLM Lineage via Spectral Fingerprints in Weight Space}
         {COLM\textquotesingle2026}
@@ -114,9 +122,9 @@
 
         \vspace{-1mm}
         \publication{Zijie Liu, Jinhao Duan, \textbf{Bingqi Shang}, Xinming An, Sijia Liu, Tianlong Chen}
-        {When Retain Constraints Conflict: Mitigating Forget-Retain Interference in Tabular Data}
+        {When Retain Constraints Conflict: Mitigating Forget--Retain Interference in Tabular Data}
         {EMNLP\textquotesingle2026 Findings}
-        {https://arxiv.org/abs/2609.06786}
+        {https://aclanthology.org/2026.findings-emnlp.527/}
 
     \vspace*{-3mm}
 
@@ -134,7 +142,7 @@
         }
     \end{rSection}
 
-    \begin{rSection}{PROFESSIONAL SKILLS}
+    \begin{rSection}{Professional Skills}
 
     \small{
     \textbf{Programming Languages}: Python, Go, C++, Java, Rust, \LaTeX, HTML, CSS, JavaScript
